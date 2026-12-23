@@ -19,15 +19,8 @@ To build from source, extract the source archive and run `build.cmd`. It uses th
 
 ## Set up a Vibe Coding layout by hand
 
-Arrange the desktop from left to right as **CodeDock projects → sessions and files → Claude Code chat**. The stable app manages windows and leaves your editor layout alone.
-
-1. **Open a folder you trust.** The current Claude Code extension stays disabled in Restricted Mode. Review the folder before trusting it. Claude Code may separately ask **Trust this folder in Claude Code?** Review that decision independently. Click the project card to bring a pending dialog forward.
-2. **Open chat in the editor.** Press Ctrl+, and search for `claudeCode.preferredLocation`. Select **Editor tab**. Press Ctrl+Shift+P and run **Claude Code: Open in New Tab**.
-3. **Put sessions above files.** Press Ctrl+Shift+E for Explorer. Run **View: Open View…** and find **Claude Code: Sessions**. Drag its header above the file tree in Explorer and release when the drop zone highlights. You can also use **View: Move View**.
-4. **Keep Explorer on the left and close the right pane.** In the default layout leave Explorer in the left Primary Side Bar. If the Secondary Side Bar is on the left, move it to the right first. The two bars sit on opposite sides. When the right Secondary Side Bar is visible, hide it with Ctrl+Alt+B. If Explorer already sits in the left Secondary Side Bar, hide the right Primary Side Bar with Ctrl+B instead.
-5. **Make room for chat.** Drag the divider down until only a few files show under Sessions. Optionally hide the Activity Bar under **View → Appearance**. Existing workspaces may remember their own sidebar visibility.
-
-If Sessions is empty, check that the extension is enabled and start a chat in this folder. **View: Reset View Locations** resets all view positions. See [Custom Layout](https://code.visualstudio.com/docs/configure/custom-layout) and [Workspace Trust](https://code.visualstudio.com/docs/editing/workspaces/workspace-trust).
+1. Right-click the gray bar in VS Code’s built-in sidebar and move the sidebar to the opposite side.
+2. In the top menu, select **View → Explorer**.
 
 ## Controls
 

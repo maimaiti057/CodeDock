@@ -19,15 +19,8 @@
 
 ## 手动设置 Vibe Coding 布局
 
-目标是从左到右依次看到 **CodeDock 项目列表 → 会话与文件树 → Claude Code 对话**。稳定版只管理外部窗口，布局由你在 VS Code 里设置。
-
-1. **打开一个可信项目。** VS Code 在受限模式下不会启用当前版 Claude Code。只在了解代码来源时信任该文件夹。Claude Code 可能另弹一次 **Trust this folder in Claude Code?**，请单独判断。若编辑器无法点击，点对应项目卡片可找回弹窗。
-2. **让对话在编辑区打开。** 按 Ctrl+, 搜索 `claudeCode.preferredLocation`，选择 **Editor tab**。按 Ctrl+Shift+P，运行 **Claude Code: Open in New Tab**。
-3. **把会话放到文件树上面。** 按 Ctrl+Shift+E 打开资源管理器。运行 **View: Open View…** 并搜索 **Claude Code: Sessions**。拖动 Sessions 标题栏到资源管理器中文件树上方，看到高亮后松开。也可运行 **View: Move View** 选择目标。
-4. **让左侧显示资源管理器，收起右侧。** 默认布局下，保留左侧主侧栏中的资源管理器。如果辅助侧栏在左，先将它移到右侧。两栏始终相对。右侧可见时按 Ctrl+Alt+B 隐藏辅助侧栏。如果资源管理器已经位于左侧辅助侧栏，直接按 Ctrl+B 收起右侧主侧栏即可。
-5. **留出对话空间。** 将会话与文件树之间的分隔线往下拖，文件树只留几行。在“视图 → 外观”中按需隐藏活动栏。已有工作区可能记住各自的边栏开关状态。
-
-如果会话为空，先确认扩展已启用并在该项目中创建过对话。布局放错时可使用 **View: Reset View Locations** 重置所有视图位置。参见 [VS Code 布局指南](https://code.visualstudio.com/docs/configure/custom-layout)和[工作区信任](https://code.visualstudio.com/docs/editing/workspaces/workspace-trust)。
+1. 右键单击 VS Code 自带的灰色侧栏，选择**换边**。
+2. 在顶部菜单中选择 **查看 → 资源管理器**。
 
 ## 日常使用
 
