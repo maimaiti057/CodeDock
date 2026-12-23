@@ -1,7 +1,7 @@
 <h1 align="center">CodeDock</h1>
 
 <p align="center"><strong>把 VS Code 变成现代 Vibe Coding 工作台</strong><br>
-左边切项目，中间选会话，右边继续写代码。</p>
+左边切项目，中间选会话，右边和 Agent 对话。代码交给 Agent 写。</p>
 
 <p align="center">
   <a href="https://github.com/maimaiti057/CodeDock/releases/latest"><strong>下载 Windows 11 版</strong></a>　·　

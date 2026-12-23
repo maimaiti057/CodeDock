@@ -1,7 +1,7 @@
 <h1 align="center">CodeDock</h1>
 
 <p align="center"><strong>A modern vibe coding workspace for VS Code</strong><br>
-Switch projects on the left, pick a session in the middle, and keep coding on the right.</p>
+Switch projects on the left, pick a session in the middle, and chat with your agent on the right. Let the agent write the code.</p>
 
 <p align="center">
   <a href="https://github.com/maimaiti057/CodeDock/releases/latest"><strong>Download for Windows 11</strong></a> ·
