@@ -1,0 +1,30 @@
+{
+  "name": "codedock-layout",
+  "displayName": "CodeDock Layout",
+  "publisher": "codedock-local",
+  "description": "Show Claude Code Sessions after a local folder receives VS Code Workspace Trust.",
+  "version": "0.1.0",
+  "engines": { "vscode": "^1.90.0" },
+  "files": ["extension.js", "README.md"],
+  "main": "./extension.js",
+  "activationEvents": ["onStartupFinished"],
+  "extensionKind": ["ui"],
+  "capabilities": {
+    "untrustedWorkspaces": { "supported": "limited", "description": "Waits for Workspace Trust before opening any view." },
+    "virtualWorkspaces": { "supported": false }
+  },
+  "contributes": {
+    "commands": [{ "command": "codedockLayout.open", "title": "CodeDock: Open Claude Layout" }],
+    "configuration": {
+      "title": "CodeDock Layout",
+      "properties": {
+        "codedockLayout.autoOpen": {
+          "type": "boolean",
+          "default": true,
+          "scope": "window",
+          "description": "Open Sessions on first use of a trusted local folder. Only the user profile value is read."
+        }
+      }
+    }
+  }
+}

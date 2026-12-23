@@ -1,0 +1,6 @@
+{
+  "name": "CodeDock",
+  "settings": "{\"settings\":\"{\\n  \\\"workbench.sideBar.location\\\": \\\"left\\\",\\n  \\\"workbench.secondarySideBar.defaultVisibility\\\": \\\"hidden\\\",\\n  \\\"workbench.activityBar.location\\\": \\\"hidden\\\",\\n  \\\"claudeCode.preferredLocation\\\": \\\"panel\\\"\\n}\"}",
+  "globalState": "{\"storage\":{\"views.customizations\":\"{\\\"viewContainerLocations\\\":{},\\\"viewLocations\\\":{\\\"claudeVSCodeSessionsList\\\":\\\"workbench.view.explorer\\\"},\\\"viewContainerBadgeEnablementStates\\\":{}}\",\"workbench.explorer.views.state.hidden\":\"[{\\\"id\\\":\\\"workbench.explorer.openEditorsView\\\",\\\"isHidden\\\":true,\\\"order\\\":0},{\\\"id\\\":\\\"claudeVSCodeSessionsList\\\",\\\"isHidden\\\":false,\\\"order\\\":1},{\\\"id\\\":\\\"workbench.explorer.fileView\\\",\\\"isHidden\\\":false,\\\"order\\\":2},{\\\"id\\\":\\\"outline\\\",\\\"isHidden\\\":true,\\\"order\\\":3},{\\\"id\\\":\\\"timeline\\\",\\\"isHidden\\\":false,\\\"order\\\":4}]\"}}",
+  "extensions": "[{\"identifier\":{\"id\":\"anthropic.claude-code\"},\"displayName\":\"Claude Code for VS Code\"}]"
+}

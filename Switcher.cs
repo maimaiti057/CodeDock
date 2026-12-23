@@ -119,8 +119,8 @@ partial class Switcher : Form {
  void Launch(string path){
    try{
      if(!System.IO.Directory.Exists(path)){MessageBox.Show("目录已不存在："+path);Scan();return;}
-     var exe=System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),@"Programs\Microsoft VS Code\Code.exe");
-     Process.Start(exe,"--new-window --folder-uri \""+new Uri(path).AbsoluteUri+"\"");
+     var exe=CodeExecutable();
+     Process.Start(exe,WindowArguments(path));
      IncludeFolder(path);Remember(path);
 
    }catch(Exception ex){MessageBox.Show(ex.Message);}
@@ -234,6 +234,7 @@ partial class Switcher : Form {
    }catch(COMException){Restore();tabs=null;}
  }
  [STAThread] static void Main(string[] args){
+   useDockProfile=args.Contains("--codedock-profile");
    bool first;
    using(shortcut=new System.Threading.EventWaitHandle(false,System.Threading.EventResetMode.AutoReset,"Local\\WinHelperCodeSidebarResume"))
    using(var mutex=new System.Threading.Mutex(true,"Local\\WinHelperCodeSidebar",out first)){
@@ -247,8 +248,10 @@ partial class Switcher : Form {
     var f=new Switcher();
     try{
      if(!args.Contains("--no-hide")){
-      f.tabs=(Tabs)Activator.CreateInstance(Type.GetTypeFromCLSID(new Guid("56FDF344-FD6D-11d0-958A-006097C9A090")));
-      f.tabs.HrInit();
+      try{
+        f.tabs=(Tabs)Activator.CreateInstance(Type.GetTypeFromCLSID(new Guid("56FDF344-FD6D-11d0-958A-006097C9A090")));
+        f.tabs.HrInit();
+      }catch(COMException){f.tabs=null;}
      }
      Application.Run(f);
     }finally{f.ResetEffects();f.Restore();}

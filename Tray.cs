@@ -15,7 +15,7 @@ partial class Switcher {
  [DllImport("user32.dll")] static extern IntPtr SendMessage(IntPtr h,int msg,IntPtr wp,IntPtr lp);
  static Icon AppIcon(int size){
    try{
-     string exe=Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData)+@"\Programs\Microsoft VS Code\Code.exe";
+     string exe=CodeExecutable();
      IntPtr raw;
      if(System.IO.File.Exists(exe)&&PrivateExtractIcons(exe,0,size,size,out raw,IntPtr.Zero,1,0)==1&&raw!=IntPtr.Zero){
        try{return (Icon)Icon.FromHandle(raw).Clone();}finally{DestroyIcon(raw);}
@@ -107,7 +107,7 @@ partial class Switcher {
    if(h==IntPtr.Zero)Launch(path);else SelectWindow(h);
  }
  void NewWindow(){
-   try{System.Diagnostics.Process.Start(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData)+@"\Programs\Microsoft VS Code\Code.exe","--new-window");}
+   try{System.Diagnostics.Process.Start(CodeExecutable(),WindowArguments(null));}
    catch(Exception e){MessageBox.Show(e.Message);}
  }
 }

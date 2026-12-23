@@ -10,4 +10,5 @@ if not exist "%CSC%" (
 if not exist dist mkdir dist
 "%CSC%" /nologo /target:winexe /platform:anycpu /optimize+ /r:System.Web.Extensions.dll /out:dist\CodeSidebar.exe *.cs
 if errorlevel 1 exit /b 1
-echo Built dist\CodeSidebar.exe
+copy /y CodeDock.code-profile dist\CodeDock.code-profile >nul || exit /b 1
+echo Built dist\CodeSidebar.exe and dist\CodeDock.code-profile

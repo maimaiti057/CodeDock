@@ -11,6 +11,7 @@ static class Projects {
    return new HashSet<string>(File.Exists(Store)?File.ReadAllLines(Store):new string[0],Paths);
  }
  internal static void Save(HashSet<string> set){
+   Directory.CreateDirectory(Path.GetDirectoryName(Store));
    string tmp=Store+".tmp";
    File.WriteAllLines(tmp,set);
    if(File.Exists(Store))File.Replace(tmp,Store,null);else File.Move(tmp,Store);
